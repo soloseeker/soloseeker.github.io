@@ -1,4 +1,4 @@
-baseURL: "https://jichinx.github.io/"
+baseURL: "https://soloseeker.github.io/"
 languageCode: "zh-cn"
 title: "JichinX's Blog"
 theme: "PaperMod"
@@ -59,7 +59,7 @@ params:
 
   socialIcons:
     - name: github
-      url: "https://github.com/JichinX"
+      url: "https://github.com/soloseeker"
 
   analytics:
     google:
@@ -71,7 +71,7 @@ params:
     hiddenInSingle: false
 
   editPost:
-    URL: "https://github.com/JichinX/JichinX.github.io/tree/main/content"
+    URL: "https://github.com/soloseeker/soloseeker.github.io/tree/main/content"
     Text: "建议修改"
     appendFilePath: true
 
