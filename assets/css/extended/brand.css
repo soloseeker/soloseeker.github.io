@@ -1,0 +1,39 @@
+/* Brand tokens for the site 寻隐斋 and its author soloseeker. */
+
+:root {
+    --brand-accent: rgb(13, 127, 117);
+    --brand-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+:root[data-theme="dark"] {
+    --brand-accent: rgb(94, 234, 212);
+}
+
+/* Logo mark: corner brackets take the text color, the dot takes the accent */
+.brand-mark .brand-mark-frame {
+    stroke: currentColor;
+}
+
+.brand-mark .brand-mark-dot {
+    fill: var(--brand-accent);
+}
+
+/* Header lockup: [mark] 寻隐斋 | soloseeker */
+.logo a .brand-mark {
+    width: 30px;
+    height: 30px;
+    margin-inline-end: 10px;
+    transform: translateY(-2px);
+}
+
+.logo a::after {
+    margin-inline-start: 12px;
+    padding-inline-start: 12px;
+    border-inline-start: 1px solid var(--border);
+    font-family: var(--brand-mono);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--secondary);
+    vertical-align: middle;
+}

@@ -1,0 +1,8 @@
+{{- /* Header lockup: site name followed by the English name from params.label.sub in hugo.yaml */ -}}
+{{- with site.Params.label.sub }}
+<style>
+    .logo a::after {
+        content: "{{ . }}";
+    }
+</style>
+{{- end }}

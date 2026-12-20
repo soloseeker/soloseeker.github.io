@@ -1,6 +1,6 @@
 baseURL: "https://soloseeker.github.io/"
 languageCode: "zh-cn"
-title: "JichinX's Blog"
+title: "寻隐斋"
 theme: "PaperMod"
 
 enableRobotsTXT: true
@@ -16,10 +16,10 @@ minify:
 
 params:
   env: production
-  title: "JichinX's Blog"
-  description: "Android & Backend Developer | AI Explorer"
-  keywords: [Blog, Android, Backend, Go, Python, AI]
-  author: "JichinX"
+  title: "寻隐斋"
+  description: "soloseeker 的个人站：独立开发的作品、开源项目与技术博客"
+  keywords: [独立开发者, soloseeker, Blog, Android, Backend, Go, Python, AI]
+  author: "soloseeker"
   images: ["<link or path of image for opengraph, twitter-cards>"]
   DateFormat: "2006-01-02"
   defaultTheme: dark
@@ -42,20 +42,35 @@ params:
   tocopen: false
 
   assets:
-    favicon: "/favicon.ico"
-    favicon16x16: "/favicon.ico"
-    favicon32x32: "/favicon.ico"
-    apple_touch_icon: "/favicon.ico"
-    pwa_manifest: "/favicon.ico"
+    favicon: "/favicon.svg"
+    favicon16x16: "/favicon-16x16.png"
+    favicon32x32: "/favicon-32x32.png"
+    apple_touch_icon: "/apple-touch-icon.png"
+    safari_pinned_tab: "/favicon.svg"
 
+  # 左上角的站点标志：图标 + 网站名 | 作者名（图标样式见 assets/css/extended/brand.css）
   label:
-    text: "JichinX"
-    icon: /favicon.ico
-    iconHeight: 35
+    text: "寻隐斋"
+    sub: "soloseeker"
+    iconSVG: >-
+      <svg class="brand-mark" viewBox="0 0 64 64" width="30" height="30" aria-hidden="true">
+      <g class="brand-mark-frame" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 28V18a5 5 0 0 1 5-5h10"/>
+      <path d="M36 13h10a5 5 0 0 1 5 5v10"/>
+      <path d="M51 36v10a5 5 0 0 1-5 5H36"/>
+      <path d="M28 51H18a5 5 0 0 1-5-5V36"/>
+      </g>
+      <circle class="brand-mark-dot" cx="32" cy="32" r="7"/>
+      </svg>
 
+  # 页脚里显示的备案号（会渲染成指向工信部备案系统的链接）
+  footer:
+    text: "[鲁ICP备2024081212号-4](https://beian.miit.gov.cn/)"
+
+  # 首页顶部的简介，使用主题默认样式
   homeInfoParams:
-    Title: "你好，我是许继昌 👋"
-    Content: "Android 开发者 & 后端工程师<br>目前正在探索 AI 智能体开发<br><br>在这里分享技术心得、项目经验和学习笔记"
+    Title: "你好，我是 soloseeker 👋"
+    Content: "擅长 App、Python、Golang 和智能体，热爱开源  \n在这里分享技术心得、项目经验和学习笔记"
 
   socialIcons:
     - name: github
@@ -86,6 +101,25 @@ params:
 
 menu:
   main:
+    # “作品”是一个二级菜单：下面的子项各自直接跳到对应的网站
+    - identifier: works
+      name: 作品
+      weight: 5
+    - identifier: app
+      name: App
+      url: https://app.soloseeker.com.cn/
+      parent: works
+      weight: 1
+    - identifier: agent
+      name: 智能体
+      url: https://agent.soloseeker.com.cn/
+      parent: works
+      weight: 2
+    - identifier: opensource
+      name: 开源
+      url: https://github.com/soloseeker
+      parent: works
+      weight: 3
     - identifier: categories
       name: 分类
       url: /categories/

@@ -1,0 +1,75 @@
+/* Dropdown for menu entries that have sub-items (children in hugo.yaml).
+   Shown on hover and while focused, so it works with mouse, keyboard and touch
+   without any script. */
+
+/* the dropdown has to extend below the menu bar */
+#menu {
+    overflow: visible;
+}
+
+.has-dropdown {
+    position: relative;
+}
+
+.menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--primary);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.menu-caret {
+    transition: transform 0.15s ease;
+}
+
+.has-dropdown:hover .menu-caret,
+.has-dropdown:focus-within .menu-caret {
+    transform: rotate(180deg);
+}
+
+#menu .dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    inset-inline-start: 0;
+    z-index: 20;
+    margin: 0;
+    padding: 6px 0;
+    min-width: 10em;
+    list-style: none;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+#menu .has-dropdown:hover .dropdown,
+#menu .has-dropdown:focus-within .dropdown {
+    display: block;
+}
+
+/* the theme spaces sibling items with a margin; the dropdown rows don't want it */
+#menu .dropdown li + li {
+    margin-inline-start: 0;
+}
+
+#menu .dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+#menu .dropdown a:hover {
+    background: var(--code-bg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-caret {
+        transition: none;
+    }
+}
