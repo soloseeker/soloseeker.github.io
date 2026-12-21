@@ -14,6 +14,12 @@ minify:
   disableXML: true
   minifyOutput: true
 
+# 允许在 Markdown 里直接写 HTML（页脚的备案号链接用到了）
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
 params:
   env: production
   title: "寻隐斋"
@@ -63,9 +69,10 @@ params:
       <circle class="brand-mark-dot" cx="32" cy="32" r="7"/>
       </svg>
 
-  # 页脚里显示的备案号（会渲染成指向工信部备案系统的链接）
+  # 页脚里显示的备案号：ICP 备案和公安备案，各自链接到对应的查询系统（新标签页打开）。
+  # 公安备案前面带官方图标 static/beian.png
   footer:
-    text: "[鲁ICP备2024081212号-4](https://beian.miit.gov.cn/)"
+    text: '<a href="https://beian.miit.gov.cn/" rel="noreferrer" target="_blank">鲁ICP备2024081212号-4</a> · <a href="https://beian.mps.gov.cn/#/query/webSearch?code=37021102001962" rel="noreferrer" target="_blank"><img class="beian" src="/beian.png" alt="">鲁公网安备37021102001962号</a>'
 
   # 首页顶部的简介，使用主题默认样式
   homeInfoParams:

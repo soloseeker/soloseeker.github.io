@@ -37,3 +37,17 @@
     color: var(--secondary);
     vertical-align: middle;
 }
+
+/* 公安备案图标 in the footer: the theme makes every image a block, this one has to sit inline */
+.footer img.beian {
+    display: inline-block;
+    height: 16px;
+    width: auto;
+    margin-inline-end: 4px;
+    vertical-align: -2px;
+}
+
+/* keep each filing number on one line on narrow screens */
+.footer a {
+    white-space: nowrap;
+}
